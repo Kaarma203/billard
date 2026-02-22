@@ -1,0 +1,90 @@
+Tournoi de Guy et Melinda
+
+Les équipes :
+
+
+Équipe1) Freddy - Patrick => actions restantes 0 actions
+Équipe2) Nancy - Francois => actions restantes 0 actions
+Équipe3) Georgette - Philippe => actions restantes 0 actions
+Équipe4) Henri - Bernard => actions restantes 0 actions
+Équipe5) Brandon - Lejuste Michel => actions restantes 0 actions
+Équipe6) Coco - Théo => actions restantes 0 actions
+Équipe7) Guy - Costa => actions restantes 0 actions
+Équipe8) Arthur - Noah => actions restantes 0 actions
+Équipe9) Gregory - Jessica => actions restantes 0 actions
+Équipe10) Amélie - Philippe => actions restantes 0 actions
+Équipe11) Mickael - Angélique => actions restantes 0 actions
+Équipe12) Guillaume - Jérome => actions restantes 0 actions
+Équipe13) Guislain - Donovan => actions restantes 1 actions
+Équipe14) Manu - Julie => actions restantes 0 actions
+Équipe15) George - Steve => actions restantes 0 actions
+Équipe16) Thomas - Mathéo => actions restantes 0 actions
+Équipe17) Dash - Alex => actions restantes 0 actions
+Équipe18) Renato - Claude => actions restantes 0 actions
+Équipe19) Noël - Gérald => actions restantes 0 actions
+Équipe20) Kastelo - David => actions restantes 0 actions
+Équipe21) Thibault - Malvin => actions restantes 0 actions
+Équipe22) Marc - Dirck => actions restantes 0 actions
+
+
+Les match :
+
+
+Tour 1
+Match 1: 20 VS 14, Résultat: 20
+Match 2: 6 VS 17, Résultat: 17
+Match 3: 21 VS 3, Résultat: 21
+Match 4: 1 VS 22, Résultat: 22
+Match 5: 13 VS 7, Résultat: 13
+Match 6: 9 VS 16, Résultat: 16
+Match 7: 18 VS 15, Résultat: 18
+Match 8: 2 VS 8, Résultat: 8
+Match 9: 4 VS 10, Résultat: 10
+Match 11: 11 VS 12, Résultat: 12
+Match 12: 5 VS 19, Résultat: 5
+
+Tour 2
+Match 1: 11 VS 9, Résultat: 9
+Match 2: 7 VS 22, Résultat: 22
+Match 3: 12 VS 6, Résultat: 12
+Match 4: 20 VS 21, Résultat: 20
+Match 5: 16 VS 5, Résultat: 16
+Match 6: 3 VS 14, Résultat: 14
+Match 7: 13 VS 2, Résultat: 13
+Match 8: 15 VS 8, Résultat: 15
+Match 9: 19 VS 4, Résultat: 19
+Match 10: 17 VS 10, Résultat: 17
+Match 11: 18 VS 1, Résultat: 18
+
+Tour 3
+Match 1: 21 VS 15, Résultat: 15
+Match 2: 5 VS 14, Résultat: 14
+Match 3: 17 VS 8, Résultat: 8
+Match 4: 16 VS 12, Résultat: 16
+Match 5: 20 VS 10, Résultat: 20
+Match 6: 22 VS 18, Résultat: 18
+Match 7: 9 VS 19, Résultat: 19
+
+Tour 4
+Match 1: 13 VS 17, Résultat: 17
+Match 2: 8 VS 16, Résultat: 8
+Match 3: 12 VS 15, Résultat: 15
+Match 4: 20 VS 18, Résultat: 18
+Match 5: 14 VS 19, Résultat: 19
+
+Tour 5
+Match 1: 22 VS 18, Résultat: 22
+Match 2: 15 VS 19, Résultat: 15
+Match 3: 13 VS 16, Résultat: 13
+Match 4: 20 VS 8, Résultat: 20
+
+Tour 6
+Match 1: 17 VS 20, Résultat: 17
+Match 2: 22 VS 15, Résultat: 15
+Match 3: 13 VS 18, Résultat: 13
+
+Tour 7
+Match 1: 13 VS 17, Résultat: 13
+
+Tour 8
+Match 1: 13 VS 15, Résultat: 13

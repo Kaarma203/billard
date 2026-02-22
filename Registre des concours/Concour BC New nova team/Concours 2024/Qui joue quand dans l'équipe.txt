@@ -1,0 +1,29 @@
+Joueurs :
+-Thibault
+    2x2
+-Gérald
+-Olivier
+-Egzon
+    2x2
+-Mike
+    Mixte
+-Guy
+-Rachel
+    Mixte
+    2x2
+-Arthur
+-Michel
+    2x2
+-Noah
+    3x3
+    Individuel
+-Dash
+    Mixte
+-Ceulemans
+    2x2
+
+Jours :
+Vendredi 19h 3x3 : 1 joueur
+Samedi 11h mixte : 3 joueurs
+Samedi 18h Indiv : 1 joueur
+Dimanche 11h 2x2 : 5 joueurs

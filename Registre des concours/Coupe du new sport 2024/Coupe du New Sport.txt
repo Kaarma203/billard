@@ -1,0 +1,92 @@
+Coupe du New Sport
+
+Les équipes :
+
+
+Équipe1) Arthur => actions restantes 0 actions
+Équipe2) Mathéo => actions restantes 0 actions
+Équipe3) Marco => actions restantes 0 actions
+Équipe4) Noah => actions restantes 0 actions
+Équipe5) Lens => actions restantes 0 actions
+Équipe6) Benoit => actions restantes 0 actions
+Équipe7) Thomas => actions restantes 0 actions
+Équipe8) Jérome => actions restantes 0 actions
+Équipe9) Amélie => actions restantes 0 actions
+Équipe10) Guillaume => actions restantes 0 actions
+Équipe11) Gregory => actions restantes 0 actions
+Équipe12) Philippe Henry => actions restantes 0 actions
+Équipe13) Albert => actions restantes 0 actions
+Équipe14) Jean-Marie => actions restantes 0 actions
+Équipe15) Guislain => actions restantes -1 actions
+Équipe16) Stéphane => actions restantes 0 actions
+Équipe17) Gérald => actions restantes 0 actions
+Équipe18) Guy Lejuste => actions restantes 0 actions
+Équipe19) Thibault => actions restantes 0 actions
+Équipe20) Ceulemans => actions restantes 0 actions
+Équipe21) Mozart => actions restantes 0 actions
+Équipe22) Christophe => actions restantes 1 actions
+Équipe23) Jhonny => actions restantes 0 actions
+
+
+Les match :
+
+
+Tour 1
+Match 1: 18 VS 6, Résultat: 18
+Match 2: 1 VS 3, Résultat: 1
+Match 3: 13 VS 14, Résultat: 14
+Match 4: 12 VS 23, Résultat: 12
+Match 6: 16 VS 4, Résultat: 4
+Match 7: 22 VS 2, Résultat: 2
+Match 8: 17 VS 11, Résultat: 17
+Match 9: 15 VS 21, Résultat: 15
+Match 10: 10 VS 5, Résultat: 10
+Match 11: 7 VS 8, Résultat: 8
+Match 12: 19 VS 20, Résultat: 19
+
+Tour 2
+Match 1: 9 VS 5, Résultat: 9
+Match 2: 16 VS 23, Résultat: 23
+Match 3: 19 VS 15, Résultat: 19
+Match 4: 8 VS 2, Résultat: 2
+Match 5: 17 VS 11, Résultat: 17
+Match 6: 22 VS 6, Résultat: 22
+Match 7: 7 VS 13, Résultat: 7
+Match 8: 12 VS 14, Résultat: 12
+Match 9: 4 VS 10, Résultat: 10
+Match 10: 21 VS 1, Résultat: 1
+Match 11: 3 VS 18, Résultat: 18
+
+Tour 3
+Match 1: 20 VS 22, Résultat: 22
+Match 2: 12 VS 8, Résultat: 12
+Match 4: 17 VS 10, Résultat: 10
+Match 5: 14 VS 15, Résultat: 15
+Match 7: 9 VS 2, Résultat: 2
+Match 8: 7 VS 4, Résultat: 4
+Match 9: 1 VS 23, Résultat: 1
+Match 10: 19 VS 18, Résultat: 19
+
+Tour 4
+Match 1: 2 VS 18, Résultat: 18
+Match 2: 15 VS 19, Résultat: 15
+Match 3: 12 VS 9, Résultat: 12
+Match 4: 10 VS 4, Résultat: 4
+Match 5: 22 VS 1, Résultat: 22
+
+Tour 5
+Match 1: 17 VS 15, Résultat: 15
+Match 2: 2 VS 18, Résultat: 18
+Match 3: 4 VS 12, Résultat: 4
+Match 4: 19 VS 22, Résultat: 22
+Match 5: 1 VS 10, Résultat: 1
+
+Tour 6
+Match 1: 18 VS 4, Résultat: 4
+Match 2: 15 VS 12, Résultat: 15
+Match 3: 1 VS 22, Résultat: 22
+
+Tour 7
+Match 1: 22 VS 4, Résultat: 22
+Match 2: 22 VS 15, Résultat: 22
+Match 3: 15 VS 4, Résultat: 4
